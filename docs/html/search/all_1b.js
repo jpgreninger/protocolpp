@@ -47,7 +47,7 @@ var searchData=
   ['security_20association_20ecdsasa_44',['Elliptic Curve Digital Signature Algorithm Security Association (ECDSASA)',['../classjecdsafpsa.html#ECFPDSA',1,'']]],
   ['security_20association_20ecf2mdsasa_20for_20f2m_45',['Elliptic Curve Digital Signature Algorithm Security Association (ECF2MDSASA) for F2M',['../classjecdsaf2msa.html#ECF2MDSA',1,'']]],
   ['security_20association_20ecfdsasa_20for_20f2m_20and_20fp_46',['Elliptic Curve Digital Signature Algorithm Security Association (ECFDSASA) for F2M and Fp',['../classjecdsafsa.html#ECFDSA',1,'']]],
-  ['security_20association_20gresa_47',['General Encapsulation Protocol Security Association (GRESA)',['../classjgresa.html#JGREPSA',1,'']]],
+  ['security_20association_20gresa_47',['Generic Routing Encapsulation Security Association (GRESA)',['../classjgresa.html#JGREPSA',1,'']]],
   ['security_20association_20icmpsa_48',['Internet Control Message Protocol Security Association (ICMPSA)',['../classjicmpsa.html#ICMPSA_ClassSA',1,'']]],
   ['security_20association_20payload_49',['security association payload',['../classjikev2.html#MSecAssPyld',1,'Security Association Payload'],['../classjikev2sa.html#SecAssPyld',1,'Security Association Payload']]],
   ['security_20association_20srtp_50',['Secure Real-Time Protocol Security Association (SRTP)',['../classjsrtpsa.html#SRTPSA_ClassSA',1,'']]],

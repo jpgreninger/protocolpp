@@ -31,7 +31,7 @@ var NAVTREE =
       [ "User Datagram Protocol (UDP)", "index.html#UDPROT", null ],
       [ "Virtual eXtensible Local Area Network (VXLAN)", "index.html#VXLANPROT", null ],
       [ "Transport Control Protocol (TCP)", "index.html#TCPROT", null ],
-      [ "General Encapsulation Protocol (GRE)", "index.html#JGREPROT", null ],
+      [ "Generic Routing Encapsulation (GRE)", "index.html#JGREPROT", null ],
       [ "Network Virtualization Using Generic Routing Encapsulation (NVGRE)", "index.html#JNVGREPROT", null ],
       [ "Internet Control Message Protocol (ICMP)", "index.html#ICMPROT", null ],
       [ "Internet Protocol (IP)", "index.html#IPROT", null ],
