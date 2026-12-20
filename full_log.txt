@@ -1,3 +1,87 @@
+[33mcommit 584b3224c25a464698e28bc6fc8b19be39ea0fdf[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mrelease-5.7.4[m[33m, [m[1;33mtag: [m[1;33mrelease-v5.7.3-31Oct2026[m[33m)[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Sat Dec 19 21:56:38 2026 -0700
+
+    updated mudsums
+
+[33mcommit f16f50bb9b35d0b14163963fb6e24d51caa2ca61[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Sat Dec 19 21:40:06 2026 -0700
+
+    fix line endings
+
+[33mcommit bd5bfd455f056e173080da385ace86ccbcee97f1[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Sat Dec 19 21:35:34 2026 -0700
+
+    fix line endings
+
+[33mcommit 3d5ee68deb7c2a348571a9f324b6ad9bec4b7f1a[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Sat Dec 19 21:33:49 2026 -0700
+
+    fix line endings
+
+[33mcommit db443a15e42402bd9d9aadc394e4ea8862ea16d4[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Sat Dec 19 20:20:58 2026 -0700
+
+    documentation updates
+
+[33mcommit bc0ef7b8f1e4083549f975a11147c42f1b421550[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Fri Oct 30 23:52:12 2026 -0600
+
+    Debug of XWING
+
+[33mcommit 48ddf20c05c062cfb4d8745c028ca1bf8f75ed9c[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Fri Oct 30 00:14:23 2026 -0600
+
+    Fixed logging to include status decode
+
+[33mcommit e118b080324340b0fee0265bab673f78953f8e5d[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Fri Oct 30 00:02:39 2026 -0600
+
+    Fixed logging to include status decode
+
+[33mcommit 48f3c911691e87817f4681251b0aec7ec4bbf33f[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Thu Oct 29 23:03:09 2026 -0600
+
+    Added debug messaging for XWING
+
+[33mcommit a0e6721ce328853bd9aa3b9f0061db2163e42767[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Tue Oct 6 23:40:50 2026 -0600
+
+    Fixed
+
+[33mcommit fbc4246aa2cb7c65437db307a5aa0d99194561b3[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Tue Oct 6 23:37:47 2026 -0600
+
+    Fixes for xwing public key
+
+[33mcommit 553cc7d2b639ae0e993b14cc00d6e32adb51e02a[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Tue Oct 6 20:11:23 2026 -0600
+
+    Add xwing tests
+
+[33mcommit 7d9e5d8d468695f590a9f3129dc4f587e49a9419[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Tue Oct 6 20:00:45 2026 -0600
+
+    Fix for XWING
+
+[33mcommit 414c5f92e8d1fa5bedb44a11b407a46d0c7bc656[m
+Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
+Date:   Fri Sep 18 22:58:13 2026 -0600
+
+    update full log and mudsums
+
 [33mcommit 077882676aa72cb7ce9467f53abe978005eafc59[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mrelease-5.7.4[m[33m, [m[1;32mrelease-5.7.3[m[33m)[m
 Author: John Peter Greninger (JPGNetworks, LLC) <jgreninger@hotmail.com>
 Date:   Fri Sep 18 22:43:07 2026 -0600
