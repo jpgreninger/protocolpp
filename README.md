@@ -1,5 +1,5 @@
-# Protocolpp®(Protocol++®) 5.7.4 Released October 31, 2026!
-https://youtu.be/6Ll2gaHgblY?si=8qmnuZvyNToMUHK3
+# Protocolpp®(Protocol++®) 5.7.4 Re-released December 25, 2026!
+https://youtu.be/7Lf3KAZZdTs?si=nDyjeDEfawdSAkAx
 
 Only https://jgreninger.wixsite.com/protocolpp has the rights to update, modify,
 license, distribute, sell, or make copies of Protocolpp®(Protocol++®).
