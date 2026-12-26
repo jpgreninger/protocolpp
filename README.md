@@ -1,7 +1,7 @@
 # Protocolpp®(Protocol++®) 5.7.4 Re-released December 25, 2026!
 https://youtu.be/7Lf3KAZZdTs?si=nDyjeDEfawdSAkAx
 
-Full CSNA 2.0 support! Move to Post-Quantum Today
+<B>Full CNSA 2.0 support! Move to Post-Quantum Today</B>
 
 Only https://jgreninger.wixsite.com/protocolpp has the rights to update, modify,
 license, distribute, sell, or make copies of Protocolpp®(Protocol++®).
